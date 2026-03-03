@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Credencial IPN</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            background: linear-gradient(135deg, #6b003f, #8b004f);
+            font-family: Arial, sans-serif;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .credencial{
+            width:380px;
+            background:white;
+            border-radius:20px;
+            box-shadow:0px 10px 25px rgba(0,0,0,0.4);
+            padding:20px;
+            text-align:center;
+        }
+
+        .logo{
+            width:250px;
+            margin-bottom:10px;
+        }
+
+        .boleta{
+            font-size:28px;
+            color:#0a6c8e;
+            margin:10px 0;
+            font-weight:bold;
+        }
+
+        .foto{
+            width:180px;
+            height:220px;
+            object-fit:cover;
+            border-radius:10px;
+            margin:10px 0;
+            border:3px solid #8b004f;
+        }
+
+        .curp{
+            color:#2e8b57;
+            font-weight:bold;
+            margin:5px 0;
+        }
+
+        .nombre{
+            font-size:20px;
+            font-weight:bold;
+            margin:10px 0;
+        }
+
+        .escuela{
+            font-size:14px;
+            margin:10px 0;
+            line-height:1.4;
+        }
+
+        .vigente{
+            background:#2e8b57;
+            color:white;
+            padding:15px;
+            font-size:18px;
+            font-weight:bold;
+            border-radius:10px;
+            margin-top:15px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="credencial">
+
+    <!-- Cambia logo.png por el nombre de tu imagen del logo -->
+    <img src="logo.png" class="logo" alt="Logo IPN">
+
+    <div class="boleta">2025061436</div>
+
+    <!-- Cambia foto.png por el nombre de tu foto -->
+    <img src="foto.png" class="foto" alt="Foto del estudiante">
+
+    <div class="curp">COCA091122HMCRBLA0</div>
+
+    <div class="nombre">
+        ALI URIEL CORTES CABRERA
+    </div>
+
+    <div class="escuela">
+        BACHILLERATO BIVALENTE <br>
+        CECyT 6 "Miguel Othón de Mendizábal"
+    </div>
+
+    <div class="vigente">
+        CREDENCIAL VIGENTE
+    </div>
+
+</div>
+
+</body>
+</html>
